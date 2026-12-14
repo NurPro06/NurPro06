@@ -1,4 +1,4 @@
-name: Generate snake
+name: Profile art
 
 on:
   schedule:
@@ -15,6 +15,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw contribution heatmap
+        run: python scripts/heatmap.py dist/contrib-heatmap.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USER_LOGIN: ${{ github.repository_owner }}
+
       - name: Generate snake SVGs
         uses: Platane/snk/svg-only@v3
         with:

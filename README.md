@@ -1,5 +1,11 @@
 <div align="center">
 
+<h3><code>nurpro06@github ~ $ ./contributions.sh</code></h3>
+
+<img src="https://raw.githubusercontent.com/NurPro06/NurPro06/output/contrib-heatmap.svg" width="860" alt="Contribution heatmap for every year, refreshed daily" />
+
+<br><br>
+
 <h3><code>nurpro06@github ~ $ ./snake.sh</code></h3>
 
 <picture>
